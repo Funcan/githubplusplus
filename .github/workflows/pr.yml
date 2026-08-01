@@ -24,4 +24,4 @@ jobs:
       - name: test
         run: make test
 
-      - uses: Funcan/gh-action-lint@c5c57bf915ed44a4da8dff2710bcb3f9823bc3fc # main
+      - uses: Funcan/gh-action-lint@3925e45cc84e214dd0913f720664ae8439352bae # main
